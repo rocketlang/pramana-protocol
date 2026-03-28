@@ -1,0 +1,39 @@
+{
+  "name": "pramana-protocol",
+  "version": "1.0.0",
+  "description": "PRAMANA/1.0 — A Self-Verifying Cognition Protocol for AI-Native Service Universes. Three strands. Four signals. Five authenticity levels. The PHALA signal closes the loop.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "PROTOCOL.md",
+    "PAPER.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "pramana",
+    "ai-protocol",
+    "capability-registry",
+    "knowledge-codex",
+    "phala-signal",
+    "authenticity-marker",
+    "rca-loop",
+    "forja",
+    "ankr",
+    "dharmakirti"
+  ],
+  "author": "Capt. Anil Kumar Sharma <capt.anil.sharma@powerpbox.org> (PowerPbox IT Solutions Pvt Ltd)",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rocketlang/pramana-protocol.git"
+  },
+  "homepage": "https://zenodo.org/records/19273330",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
